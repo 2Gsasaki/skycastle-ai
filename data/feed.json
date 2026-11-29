@@ -1,11 +1,11 @@
 {
   "date": "2026-11-30",
-  "fog_score": 60.0,
-  "castle_score": 31.0,
-  "dew_point": 1.86,
-  "dew_spread": 2.81,
-  "fog_probability": 0.776,
-  "castle_probability": 0.928,
-  "castle_event_probability": 0.853,
+  "fog_score": 60.9,
+  "castle_score": 35.5,
+  "dew_point": 2.11,
+  "dew_spread": 2.82,
+  "fog_probability": 0.771,
+  "castle_probability": 0.945,
+  "castle_event_probability": 0.862,
   "event": "Castle"
 }
