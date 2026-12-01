@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:06:18.445753+09:00",
+  "generated_at": "2026-12-02T08:06:15.208529+09:00",
   "method": "past_only_model_with_observed_weather",
   "note": "その月より前の記録で学習し、当日の実際の気象条件で振り返った参考値です。",
   "rows": [
@@ -17653,7 +17653,7 @@
       "wind": 6.55,
       "cloud": 3.0,
       "rain": 0.0,
-      "fog_observed": 0,
+      "fog_observed": 1,
       "castle_visible": 0,
       "note": null,
       "fog_probability": 0.44,
@@ -17663,7 +17663,7 @@
       "dew_point": 5.27,
       "dew_spread": 2.28,
       "event": null,
-      "updated_at": "2026-12-02T04:04:06.074547+09:00",
+      "updated_at": "2026-12-02T08:06:08.023102+09:00",
       "castle_event_probability": 0.044,
       "date": "2026-12-02"
     }
