@@ -9,7 +9,7 @@
     "weathercode": 2,
     "science_features": {
       "date": "2026-12-09",
-      "prev_18_23_rain_sum": 0.30000000000000004,
+      "prev_18_23_rain_sum": 0.0,
       "rain_00_01_sum": 0.0,
       "min_temp_02_04": 9.0,
       "temp_drop_to_04": 2.416666666666666,
@@ -21,7 +21,7 @@
       "cloud_06_08_mean": 59.333333333333336,
       "rain_06_08_sum": 0.0,
       "wind_06_08_mean": 2.3000000000000003,
-      "hours_since_rain_at_06": 7.0,
+      "hours_since_rain_at_06": 24.0,
       "visibility_05_06_mean": 18520.0,
       "visibility_05_06_min": 15640.0,
       "visibility_06_08_mean": 23106.666666666668,
@@ -41,7 +41,7 @@
     "weathercode": 3,
     "science_features": {
       "date": "2026-12-10",
-      "prev_18_23_rain_sum": 0.7999999999999999,
+      "prev_18_23_rain_sum": 0.6,
       "rain_00_01_sum": 0.0,
       "min_temp_02_04": 6.7,
       "temp_drop_to_04": 1.4333333333333345,
