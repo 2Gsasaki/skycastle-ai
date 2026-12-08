@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:45:38.261910+09:00",
+  "generated_at": "2026-12-08T09:27:20.862704+09:00",
   "predictions": [
     {
       "date": "2026-12-09",
@@ -9,20 +9,20 @@
       "cloud": 59.5,
       "rain": 0.0,
       "weathercode": 2,
-      "castle_event_probability": 0.038,
+      "castle_event_probability": 0.043,
       "event": "None",
       "legacy_fog_probability": 0.796,
       "legacy_castle_probability": 0.656,
       "legacy_castle_event_probability": 0.538,
       "probability_source": "scientific_castle_lightgbm",
       "probability_source_label": "夜間気象・季節・過去実績AI",
-      "expectation_score": 25,
-      "expectation_upper_percent": 27,
+      "expectation_score": 30,
+      "expectation_upper_percent": 25,
       "expectation_reference_season": "秋冬",
       "expectation_month_score_cap": 60,
       "recent_baseline_probability": 0.0192,
       "scientific_features": {
-        "prev_18_23_rain_sum": 0.3,
+        "prev_18_23_rain_sum": 0.0,
         "rain_00_01_sum": 0.0,
         "min_temp_02_04": 9.0,
         "temp_drop_to_04": 2.417,
@@ -34,7 +34,7 @@
         "cloud_06_08_mean": 59.333,
         "rain_06_08_sum": 0.0,
         "wind_06_08_mean": 2.3,
-        "hours_since_rain_at_06": 7.0,
+        "hours_since_rain_at_06": 24.0,
         "month": 12.0,
         "day_of_year_sin": -0.373,
         "day_of_year_cos": 0.928
@@ -61,7 +61,7 @@
       "expectation_month_score_cap": 60,
       "recent_baseline_probability": 0.0192,
       "scientific_features": {
-        "prev_18_23_rain_sum": 0.8,
+        "prev_18_23_rain_sum": 0.6,
         "rain_00_01_sum": 0.0,
         "min_temp_02_04": 6.7,
         "temp_drop_to_04": 1.433,
