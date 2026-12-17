@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:24:35.826070+09:00",
+  "generated_at": "2026-12-17T17:21:20.466234+09:00",
   "method": "past_only_model_with_observed_weather",
   "note": "その月より前の記録で学習し、当日の実際の気象条件で振り返った参考値です。",
   "rows": [
@@ -18281,7 +18281,51 @@
       "event": null,
       "updated_at": "2026-12-16T22:24:27.831891+09:00",
       "castle_event_probability": 0.138,
-      "date": "2026-12-16"
+      "date": "2026-12-16",
+      "retrospective_probability": 0.2861,
+      "retrospective_expectation_score": 60,
+      "retrospective_upper_percent": 4,
+      "retrospective_baseline_probability": 0.0247,
+      "retrospective_reference_season": "秋冬",
+      "retrospective_month_score_cap": 60,
+      "scientific_features": {
+        "prev_18_23_rain_sum": 0.0,
+        "rain_00_01_sum": 0.0,
+        "min_temp_02_04": 3.1,
+        "temp_drop_to_04": 2.233,
+        "humidity_05_06_mean": 96.0,
+        "wind_05_06_mean": 3.4,
+        "cloud_05_06_mean": 45.0,
+        "rain_05_06_sum": 0.0,
+        "dew_spread_05_06": 0.575,
+        "cloud_06_08_mean": 40.0,
+        "rain_06_08_sum": 0.0,
+        "wind_06_08_mean": 4.8,
+        "hours_since_rain_at_06": 24.0,
+        "month": 12.0,
+        "day_of_year_sin": -0.259,
+        "day_of_year_cos": 0.966
+      }
+    },
+    {
+      "temp": 8.7,
+      "humidity": 91.75,
+      "wind": 11.775,
+      "cloud": 100.0,
+      "rain": 3.175,
+      "fog_observed": 0,
+      "castle_visible": 0,
+      "note": null,
+      "fog_probability": 0.005,
+      "castle_probability": 0.829,
+      "fog_score": 57.1,
+      "castle_score": 49.1,
+      "dew_point": 7.43,
+      "dew_spread": 1.27,
+      "event": null,
+      "updated_at": "2026-12-17T17:19:09.198480+09:00",
+      "castle_event_probability": 0.013,
+      "date": "2026-12-17"
     }
   ]
 }
