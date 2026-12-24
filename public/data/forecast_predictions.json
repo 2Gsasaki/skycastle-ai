@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:48:52.084891+09:00",
+  "generated_at": "2026-12-24T09:07:29.569192+09:00",
   "predictions": [
     {
       "date": "2026-12-25",
@@ -11,9 +11,9 @@
       "weathercode": 51,
       "castle_event_probability": 0.0136,
       "event": "None",
-      "legacy_fog_probability": 0.013,
-      "legacy_castle_probability": 0.517,
-      "legacy_castle_event_probability": 0.006,
+      "legacy_fog_probability": 0.185,
+      "legacy_castle_probability": 0.851,
+      "legacy_castle_event_probability": 0.049,
       "probability_source": "scientific_castle_lightgbm",
       "probability_source_label": "夜間気象・季節・過去実績AI",
       "expectation_score": 10,
