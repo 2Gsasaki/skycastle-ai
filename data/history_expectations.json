@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:40:42.999997+09:00",
+  "generated_at": "2026-12-24T09:07:34.617308+09:00",
   "method": "past_only_model_with_observed_weather",
   "note": "その月より前の記録で学習し、当日の実際の気象条件で振り返った参考値です。",
   "rows": [
@@ -18530,7 +18530,7 @@
     {
       "temp": 2.1,
       "humidity": 77.5,
-      "wind": 2.7249999999999996,
+      "wind": 2.725,
       "cloud": 9.25,
       "rain": 0.0,
       "fog_observed": 0,
@@ -18589,7 +18589,51 @@
       "event": "FogOnly",
       "updated_at": "2026-12-23T17:40:34.536555+09:00",
       "castle_event_probability": 0.364,
-      "date": "2026-12-23"
+      "date": "2026-12-23",
+      "retrospective_probability": 0.0305,
+      "retrospective_expectation_score": 20,
+      "retrospective_upper_percent": 33,
+      "retrospective_baseline_probability": 0.0247,
+      "retrospective_reference_season": "秋冬",
+      "retrospective_month_score_cap": 60,
+      "scientific_features": {
+        "prev_18_23_rain_sum": 0.0,
+        "rain_00_01_sum": 0.0,
+        "min_temp_02_04": 1.8,
+        "temp_drop_to_04": 2.117,
+        "humidity_05_06_mean": 88.0,
+        "wind_05_06_mean": 10.6,
+        "cloud_05_06_mean": 19.0,
+        "rain_05_06_sum": 0.0,
+        "dew_spread_05_06": 1.772,
+        "cloud_06_08_mean": 48.333,
+        "rain_06_08_sum": 0.0,
+        "wind_06_08_mean": 10.1,
+        "hours_since_rain_at_06": 24.0,
+        "month": 12.0,
+        "day_of_year_sin": -0.141,
+        "day_of_year_cos": 0.99
+      }
+    },
+    {
+      "temp": 6.625,
+      "humidity": 82.75,
+      "wind": 1.425,
+      "cloud": 74.5,
+      "rain": 0.15000000000000002,
+      "fog_observed": 1,
+      "castle_visible": 0,
+      "note": null,
+      "fog_probability": 0.136,
+      "castle_probability": 0.709,
+      "fog_score": 66.5,
+      "castle_score": 60.7,
+      "dew_point": 3.9,
+      "dew_spread": 2.73,
+      "event": null,
+      "updated_at": "2026-12-24T09:07:26.229358+09:00",
+      "castle_event_probability": 0.023,
+      "date": "2026-12-24"
     }
   ]
 }
