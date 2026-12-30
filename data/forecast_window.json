@@ -1,37 +1,5 @@
 [
   {
-    "date": "2026-12-31",
-    "temp": 2.825,
-    "humidity": 68.0,
-    "wind": 8.825,
-    "cloud": 11.25,
-    "rain": 0.0,
-    "weathercode": 0,
-    "science_features": {
-      "date": "2026-12-31",
-      "prev_18_23_rain_sum": 0.0,
-      "rain_00_01_sum": 0.0,
-      "min_temp_02_04": 1.9,
-      "temp_drop_to_04": 0.10000000000000009,
-      "humidity_05_06_mean": 69.5,
-      "wind_05_06_mean": 8.45,
-      "cloud_05_06_mean": 11.0,
-      "rain_05_06_sum": 0.0,
-      "dew_spread_05_06": 5.028488372003702,
-      "cloud_06_08_mean": 11.0,
-      "rain_06_08_sum": 0.0,
-      "wind_06_08_mean": 8.933333333333335,
-      "hours_since_rain_at_06": 24.0,
-      "visibility_05_06_mean": 19720.0,
-      "visibility_05_06_min": 17700.0,
-      "visibility_06_08_mean": 12653.333333333334,
-      "visibility_06_08_min": 9520.0,
-      "visibility_change_06_08": -8180.0,
-      "fog_code_hours_05_08": 0,
-      "rain_code_hours_06_08": 0
-    }
-  },
-  {
     "date": "2027-01-01",
     "temp": 6.824999999999999,
     "humidity": 84.25,
@@ -445,6 +413,38 @@
       "visibility_change_06_08": 2500.0,
       "fog_code_hours_05_08": 0,
       "rain_code_hours_06_08": 0
+    }
+  },
+  {
+    "date": "2027-01-14",
+    "temp": 0.3,
+    "humidity": 84.25,
+    "wind": 7.175,
+    "cloud": 93.5,
+    "rain": 0.36250000000000004,
+    "weathercode": 51,
+    "science_features": {
+      "date": "2027-01-14",
+      "prev_18_23_rain_sum": 0.0,
+      "rain_00_01_sum": 0.0,
+      "min_temp_02_04": -5.5,
+      "temp_drop_to_04": 0.7166666666666659,
+      "humidity_05_06_mean": 82.0,
+      "wind_05_06_mean": 5.85,
+      "cloud_05_06_mean": 91.0,
+      "rain_05_06_sum": 0.2,
+      "dew_spread_05_06": 2.682868192210085,
+      "cloud_06_08_mean": 94.66666666666667,
+      "rain_06_08_sum": 1.35,
+      "wind_06_08_mean": 7.366666666666667,
+      "hours_since_rain_at_06": 0.0,
+      "visibility_05_06_mean": 2740.0,
+      "visibility_05_06_min": 2420.0,
+      "visibility_06_08_mean": 2718.3333333333335,
+      "visibility_06_08_min": 2280.0,
+      "visibility_change_06_08": -780.0,
+      "fog_code_hours_05_08": 0,
+      "rain_code_hours_06_08": 3
     }
   }
 ]
