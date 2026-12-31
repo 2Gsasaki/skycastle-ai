@@ -1,11 +1,11 @@
 {
   "date": "2027-01-01",
-  "fog_score": 45.9,
-  "castle_score": 41.9,
-  "dew_point": 3.84,
-  "dew_spread": 2.51,
-  "fog_probability": 0.005,
-  "castle_probability": 0.444,
+  "fog_score": 51.4,
+  "castle_score": 50.0,
+  "dew_point": 3.86,
+  "dew_spread": 2.17,
+  "fog_probability": 0.007,
+  "castle_probability": 0.4,
   "castle_event_probability": 0.005,
   "event": "None"
 }
